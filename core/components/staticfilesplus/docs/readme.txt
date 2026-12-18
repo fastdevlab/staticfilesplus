@@ -1,6 +1,6 @@
 StaticFilesPlus
 ------------------------------------------
-Version: 1.0.0-pl
+Version: 1.0.1-pl
 Author:  FastDevLab <mail@fastdevlab.com>
 License: MIT
 Repo:    https://github.com/fastdevlab/staticfilesplus
@@ -78,3 +78,26 @@ SUPPORT / ПОДДЕРЖКА
 GitHub Issues: https://github.com/fastdevlab/staticfilesplus/issues
 MODX Forum: https://community.modx.com/
 Русскоязычное сообщество MODX: https://modx.pro/
+
+BULK CONVERSION / МАССОВЫЙ ПЕРЕВОД
+------------------------------------------
+EN: Extras > StaticFilesPlus: select element types and confirm. Only sudo users
+can use this page. Back up both database and files and test on staging first.
+Existing static elements and the StaticFilesPlus plugin are skipped; files
+are never overwritten. Absolute paths with source None are used. Up to 1000
+elements are converted per run. Resolve conflicts shown in the results, then
+repeat if needed. If a save reports save_uncertain, inspect the element and
+file manually before retrying. No automatic rollback is provided. Clear MODX
+cache manually after checking. PHP code in web-accessible locations can be a
+security risk: choose a protected directory, preferably outside the web root.
+
+RU: Дополнения > StaticFilesPlus: выберите типы и подтвердите действие.
+Страница доступна только sudo-пользователям. Сначала сохраните резервные
+копии базы и файлов и проверьте работу на тестовом сайте. Статические
+элементы и сам плагин пропускаются; файлы не перезаписываются. Используются
+абсолютные пути и источник «Нет». За запуск переводится до 1000 элементов.
+Устраните показанные конфликты и при необходимости повторите запуск. При
+ошибке save_uncertain проверьте элемент и файл вручную до повтора.
+Автоматического отката нет. После проверки очистите кеш MODX вручную.
+PHP-файлы в общедоступном каталоге опасны: выберите защищённый путь,
+желательно за пределами корня сайта.

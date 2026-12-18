@@ -12,7 +12,15 @@ if ($object->xpdo) {
         case xPDOTransport::ACTION_INSTALL:
         case xPDOTransport::ACTION_UPGRADE:
             
-            $modx->log(modX::LOG_LEVEL_INFO, 'Настройка событий плагина...');
+            $language = strtolower((string) $modx->getOption('manager_language', $_SESSION ?? [], $modx->getOption('cultureKey', null, 'en')));
+            $object->set('description', strpos($language, 'ru') === 0
+                ? 'Автоматически создаёт статические файлы элементов с учётом категорий.'
+                : 'Automatically creates static files for elements organized by categories.');
+            if (!$object->save()) {
+                $modx->log(modX::LOG_LEVEL_ERROR, 'StaticFilesPlus: could not update plugin description.');
+                return false;
+            }
+            $modx->log(modX::LOG_LEVEL_INFO, 'StaticFilesPlus: configuring events.');
 
             // 1. Удаляем старые привязки (чтобы не дублировать при обновлении)
             // $object - это сам объект modPlugin

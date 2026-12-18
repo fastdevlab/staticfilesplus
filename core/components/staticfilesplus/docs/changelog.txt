@@ -1,6 +1,25 @@
+StaticFilesPlus 1.0.1-pl
+------------------------
+EN:
+- Localized installation options and plugin description (English/Russian).
+- Added a sudo-only manager page for converting existing elements to static files.
+- MODX 3 only; PHP 8.0+.
+
+RU:
+- Локализованы настройки установки и описание плагина (русский/английский).
+- Добавлена страница массового перевода элементов в статические файлы для sudo-пользователей.
+- Только MODX 3; PHP 8.0+.
+
 StaticFilesPlus 1.0.0-pl
 ------------------------
+EN:
 - Initial release.
 - Added dynamic event selection during installation (Setup Options).
 - Added Russian category transliteration support.
 - Added check for 'pdotools_elements_path'.
+
+RU:
+- Первый выпуск.
+- Добавлен выбор событий при установке.
+- Добавлена транслитерация русских названий категорий.
+- Добавлена поддержка настройки 'pdotools_elements_path'.
